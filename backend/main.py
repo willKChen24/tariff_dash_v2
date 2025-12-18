@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from fastapi.responses import FileResponse, JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
 import uvicorn
 import wits_api
 # import chardet
@@ -8,6 +9,14 @@ import wits_api
 #api instance
 app = FastAPI()
 
+#setting up CORS (allows the frontend to make requests)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"]
+)
 #country codes mapping (for base country dropdown menu)
 country_codes = {
     "US" : "USA",
@@ -76,7 +85,7 @@ countries = [
 #defining a path (displays the webpage)
 @app.get("/")
 async def shrut():
-    return FileResponse("tariff_dashboard.html")
+    return FileResponse("../frontend/dist/tariff_dashboard.html")
 
 #####dashboard stats#####
 
@@ -158,4 +167,4 @@ async def refresh_data():
 #     pass
 #main fxn
 if __name__ == "__main__":
-    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)
+    uvicorn.run("main:app", host="127.0.0.1", port=5000, reload=True)

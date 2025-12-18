@@ -1,18 +1,7 @@
-# React + Vite
+# TariffDash (React + FastAPI Complete Conversion)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TariffDash is an all-in-one website that allows you to query information on rates of duty, top tariffed categories, and trade volume for any country across the globe. 
+We are working on expanding this webapp and hopefully implementing some sort of agentic workflow to enhance user experience in the future. The documentation for this project will eventually be more in depth as this project progresses.
 
-Currently, two official plugins are available:
+TariffDash was built by Will Chen (https://www.linkedin.com/in/will-k-chen/) and Daiki Narimoto (https://www.linkedin.com/in/daiki-narimoto/). Feel free to reach out to us via LinkedIn messages or our contact info in our profiles!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
